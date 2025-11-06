@@ -1,0 +1,50 @@
+# Rust
+target/
+**/*.rs.bk
+*.pdb
+
+# Keep Cargo.lock for applications (not libraries)
+# Cargo.lock
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+data/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# AI-generated checkpoint/documentation files
+*.md
+!README.md
+!LICENSE
+!CHANGELOG.md
+
+# Coverage reports
+coverage/
+*.gcda
+*.gcno
+tarpaulin-report.html
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
