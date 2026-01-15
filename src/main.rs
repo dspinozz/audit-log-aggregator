@@ -76,7 +76,7 @@ async fn main() -> std::io::Result<()> {
         //     .burst_size(20) // Allow bursts up to 20 requests
         //     .finish();
 
-        let mut app_builder = App::new()
+        let app_builder = App::new()
             .wrap(cors)
             .wrap(Logger::default());
         

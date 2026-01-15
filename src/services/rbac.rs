@@ -1,7 +1,6 @@
 use sqlx::SqlitePool;
 use uuid::Uuid;
 use anyhow::Result;
-use crate::models::permission::Permission;
 
 #[derive(Clone)]
 pub struct RbacService {

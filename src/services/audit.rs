@@ -37,7 +37,7 @@ impl AuditService {
         .bind(&log.action)
         .bind(&log.ip_address)
         .bind(&log.user_agent)
-        .bind(&log.metadata.as_ref().and_then(|v| serde_json::to_string(v).ok()))
+        .bind(log.metadata.as_ref().and_then(|v| serde_json::to_string(v).ok()))
         .bind(&log.severity)
         .bind(now)
         .execute(&self.pool)

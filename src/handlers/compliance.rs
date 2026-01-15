@@ -30,7 +30,7 @@ pub async fn generate_report(
     let end_date = query.end_date
         .as_ref()
         .and_then(|s| DateTime::parse_from_rfc3339(s).ok().map(|dt| dt.with_timezone(&Utc)))
-        .unwrap_or_else(|| Utc::now());
+        .unwrap_or_else(Utc::now);
 
     let report = match query.report_type.as_str() {
         "GDPR" => compliance_service.generate_gdpr_report(start_date, end_date).await,

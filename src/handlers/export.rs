@@ -25,7 +25,7 @@ pub async fn export_csv(
 
     Ok(HttpResponse::Ok()
         .content_type("text/csv")
-        .header("Content-Disposition", "attachment; filename=audit_logs.csv")
+        .append_header(("Content-Disposition", "attachment; filename=audit_logs.csv"))
         .body(csv))
 }
 
@@ -47,7 +47,7 @@ pub async fn export_pdf(
 
     Ok(HttpResponse::Ok()
         .content_type("application/pdf")
-        .header("Content-Disposition", "attachment; filename=audit_logs.pdf")
+        .append_header(("Content-Disposition", "attachment; filename=audit_logs.pdf"))
         .body(pdf))
 }
 

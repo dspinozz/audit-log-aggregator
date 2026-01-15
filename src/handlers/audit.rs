@@ -50,7 +50,7 @@ pub async fn create_log(
     // Extract IP and user agent from request
     let ip_address = req
         .connection_info()
-        .remote_addr()
+        .peer_addr()
         .map(|s| s.to_string());
     
     let user_agent = req

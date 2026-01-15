@@ -5,8 +5,5 @@ pub mod services;
 pub mod config;
 pub mod utils;
 
-// Re-export commonly used items
+// Re-export models (these don't conflict)
 pub use models::*;
-pub use handlers::*;
-pub use services::*;
-
